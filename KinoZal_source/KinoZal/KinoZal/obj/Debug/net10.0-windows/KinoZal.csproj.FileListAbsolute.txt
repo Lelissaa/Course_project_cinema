@@ -1,0 +1,16 @@
+C:\Users\Елизавета\Documents\Программная инженерия\KinoZal_source\KinoZal\KinoZal\bin\Debug\net10.0-windows\KinoZal.exe
+C:\Users\Елизавета\Documents\Программная инженерия\KinoZal_source\KinoZal\KinoZal\bin\Debug\net10.0-windows\KinoZal.deps.json
+C:\Users\Елизавета\Documents\Программная инженерия\KinoZal_source\KinoZal\KinoZal\bin\Debug\net10.0-windows\KinoZal.runtimeconfig.json
+C:\Users\Елизавета\Documents\Программная инженерия\KinoZal_source\KinoZal\KinoZal\bin\Debug\net10.0-windows\KinoZal.runtimeconfig.dev.json
+C:\Users\Елизавета\Documents\Программная инженерия\KinoZal_source\KinoZal\KinoZal\bin\Debug\net10.0-windows\KinoZal.dll
+C:\Users\Елизавета\Documents\Программная инженерия\KinoZal_source\KinoZal\KinoZal\bin\Debug\net10.0-windows\KinoZal.pdb
+C:\Users\Елизавета\Documents\Программная инженерия\KinoZal_source\KinoZal\KinoZal\obj\Debug\net10.0-windows\KinoZal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Елизавета\Documents\Программная инженерия\KinoZal_source\KinoZal\KinoZal\obj\Debug\net10.0-windows\KinoZal.AssemblyInfoInputs.cache
+C:\Users\Елизавета\Documents\Программная инженерия\KinoZal_source\KinoZal\KinoZal\obj\Debug\net10.0-windows\KinoZal.AssemblyInfo.cs
+C:\Users\Елизавета\Documents\Программная инженерия\KinoZal_source\KinoZal\KinoZal\obj\Debug\net10.0-windows\KinoZal.csproj.CoreCompileInputs.cache
+C:\Users\Елизавета\Documents\Программная инженерия\KinoZal_source\KinoZal\KinoZal\obj\Debug\net10.0-windows\KinoZal.dll
+C:\Users\Елизавета\Documents\Программная инженерия\KinoZal_source\KinoZal\KinoZal\obj\Debug\net10.0-windows\refint\KinoZal.dll
+C:\Users\Елизавета\Documents\Программная инженерия\KinoZal_source\KinoZal\KinoZal\obj\Debug\net10.0-windows\KinoZal.pdb
+C:\Users\Елизавета\Documents\Программная инженерия\KinoZal_source\KinoZal\KinoZal\obj\Debug\net10.0-windows\KinoZal.genruntimeconfig.cache
+C:\Users\Елизавета\Documents\Программная инженерия\KinoZal_source\KinoZal\KinoZal\obj\Debug\net10.0-windows\ref\KinoZal.dll
+C:\Users\Елизавета\Documents\Программная инженерия\KinoZal_source\KinoZal\KinoZal\obj\Debug\net10.0-windows\KinoZal.csproj.Up2Date
